@@ -71,11 +71,7 @@ ALTOS_SRC = \
 	ao_flight.c \
 	ao_companion.c \
 	ao_pyro.c \
-
-	/*  C6 Additions  */
 	ao_pwm_stm.c \
-	/*End C6 Additions*/
-	
 	$(PROFILE) \
 	$(SAMPLE_PROFILE) \
 	$(STACK_GUARD)
