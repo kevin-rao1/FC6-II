@@ -27,6 +27,10 @@
 #include <ao_eeprom.h>
 #include <ao_pyro.h>
 
+/*  C6 Additions  */
+#include <ao_pwm.h>
+/*End C6 Additions*/
+
 int
 main(void)
 {
@@ -65,6 +69,10 @@ main(void)
 	ao_igniter_init();
 	ao_companion_init();
 	ao_pyro_init();
+
+	/*  C6 Additions  */
+	ao_pwm_init();
+	/*End C6 Additions*/
 
 	ao_config_init();
 #if AO_PROFILE

@@ -351,6 +351,34 @@ struct ao_adc {
 #define AO_COMPANION_CS_PIN	(6)
 #define AO_COMPANION_SPI_BUS	AO_SPI_2_PB13_PB14_PB15
 
+/*  C6 Additions  */
+/*
+ * PWM output
+ */
+
+#define NUM_PWM			4
+#define PWM_MAX			20000
+#define AO_PWM_TIMER		stm_tim3
+#define AO_PWM_TIMER_ENABLE	STM_RCC_APB1ENR_TIM3EN
+#define AO_PWM_TIMER_SCALE	72
+
+#define AO_PWM_0_GPIO		(&stm_gpioc)
+#define AO_PWM_0_PIN		6
+
+#define AO_PWM_1_GPIO		(&stm_gpioc)
+#define AO_PWM_1_PIN		7
+
+#define AO_PWM_2_GPIO		(&stm_gpioc)
+#define AO_PWM_2_PIN		8
+
+#define AO_PWM_3_GPIO		(&stm_gpioc)
+#define AO_PWM_3_PIN		9
+
+#define AO_AFIO_PWM_REMAP	STM_AFIO_MAPR_TIM3_REMAP
+#define AO_AFIO_PWM_REMAP_VAL	STM_AFIO_MAPR_TIM3_REMAP_PC6_PC7_PC8_PC9
+#define AO_AFIO_PWM_REMAP_MASK	STM_AFIO_MAPR_TIM3_REMAP_MASK
+/*End C6 Additions*/
+
 /*
  * Monitor
  */
